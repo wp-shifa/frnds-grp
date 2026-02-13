@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <video class="bg-video" autoplay muted loop>
+            <source src="./images/bg.mp4" type="video/mp4">
+     </video> 
+    </div>
+     <div class="container">
+       <div class="ready">
+        <h3>Love Question</h3>
+        <img src="./images/v2.png" alt="Valentine Gif">
+        <p>Are you the prettiest girl in the world?</p>
+        <div class="btn">
+            <button onclick="window.location.href='teddy.html'">Yes!</button>
+            <button onclick="showNoMessage()">No</button>
+                <p id="no-msg" class="no-msg">
+  Ohh 😤 I know you are!</p>
+        </div>
+
+        </div>
+    </div>
+    <script>
+  function showNoMessage() {
+    document.getElementById("no-msg").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
